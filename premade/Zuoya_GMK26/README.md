@@ -13,14 +13,14 @@
 
 ![0](images/0.jpg)
 
-More photos in the bottom.
+More photos at the bottom.
 
-Two top right keys can be replaced with a 2u Backspace. The plate cannot accommodate a stabliziser there, and none was included.
+Two top right keys can be replaced with a 2u Backspace. The plate cannot accommodate a stabilizer there, and none was included.
 
 ## Out of the box
-Stablizers are rattle-free. I hear no pings from the switches, neither when in place or when held to ear. The keycaps are dye-sub, with very clean legends everywhere.
+Stabilizers are rattle-free. I hear no pings from the switches, neither when in place or when held to ear. The keycaps are dye-sub, with very clean legends everywhere.
 
-Personally, I think the default sound profile is nice. Not the deepest, but not overly sharp. It's not quite.
+Personally, I think the default sound profile is nice. Not the deepest, but not overly sharp. It's not quiet.
 
 ## VIA
 The macropad works with VIA, and that's nice.
@@ -32,13 +32,13 @@ The macropad works with VIA, and that's nice.
    > In that case, try using one of the older JSON files available in the current folder
 
 2. Open [usevia.app](http://usevia.app) in a Chromium-based browser.
-3. Under`Settings`, activate `Show Design tab`.
+3. Under `Settings`, activate `Show Design tab`.
 4. Load the JSON file:
     - Go to the design tab.
     - Check that V2 definitions are disabled.
     - Drag-n-drop or `Load` the downloaded JSON file.
-    - > **Optional**: Toggle `Split Backspace og Big Spacebar` to your liking. This can always be changed under `Configure > Layouts`.
-5. Go to the `Configure` tab, authorize and remap your makropad!
+    - > **Optional**: Toggle between split Backspace and a single 2u Backspace to your liking. This can always be changed under `Configure > Layouts`.
+5. Go to the `Configure` tab, authorize and remap your macropad!
     - > [Keychron has a VIA introduction](https://www.keychron.com/blogs/archived/how-to-use-via-to-program-your-keyboard).
 
 
@@ -58,7 +58,7 @@ The macropad works with VIA, and that's nice.
 The official ZUOYA Store on AliExpress sells this macropad stating that it supports **"QMK/VIA"**. I've contacted the store to see if I can get a hold of some QMK source code, because being able to flash a home-compiled QMK firmware would give me ~~satisfaction.~~ a sense of power. Honesty first. 
 
 _Update 1_:
- An inquiry about both VIA JSON and QMK source was replied to with a promise that they send it to my email. It never arrived, on either of the mails I provided. I've send a number of reminders, and have now opened a refund request, citing missing items. 
+ An inquiry about both VIA JSON and QMK source was replied to with a promise that they send it to my email. It never arrived, on either of the mails I provided. I've sent a number of reminders, and have now opened a refund request, citing missing items.
 
 _Update 2:_
 I was just asked to return it. I didn't, as it's for a friend. I gave up on the communication.
@@ -70,7 +70,7 @@ _Update 3:_
 
 ### Real QMK?
 
-[u/ArgentStonecutter](https://www.reddit.com/user/ArgentStonecutter/) suggested to test whether the pad is running real QMK underneath (or some alternative firmwware that can be interface with VIA). [Their suggested test](https://www.reddit.com/r/BudgetKeebs/comments/1gd85lo/comment/lu0u5hz/) is to check whether tap-hold keys are supported. Gladly, they are: through `Special > Any`, I assigned a key `LT(1, KC_BSPC)`. I send `Backspace` when tapped, and activated `Layer 1` when held. This doesn't prove that the pad runs QMK underneath of course, but it fails to prove that it doesn't.
+[u/ArgentStonecutter](https://www.reddit.com/user/ArgentStonecutter/) suggested to test whether the pad is running real QMK underneath (or some alternative firmware that can interface with VIA). [Their suggested test](https://www.reddit.com/r/BudgetKeebs/comments/1gd85lo/comment/lu0u5hz/) is to check whether tap-hold keys are supported. Gladly, they are: through `Special > Any`, I assigned a key `LT(1, KC_BSPC)`. It sent `Backspace` when tapped, and activated `Layer 1` when held. This doesn't prove that the pad runs QMK underneath of course, but it fails to prove that it doesn't.
 
 If it does run QMK, Zuoya should release the source code [to not violate the license as they seemingly are already](https://github.com/qmk/qmk_firmware/issues/24085).
 

@@ -1,5 +1,5 @@
 {
-    "name": "ZUOYA  GMK26",
+    "name": "ZUOYA GMK26",
     "vendorId": "0x28E9",
     "productId": "0x3014",
     "matrix": {"rows": 6, "cols": 6},
@@ -83,7 +83,7 @@
                 "\u6309\u952e-\u591a\u5341\u5b57Solid Reactive Multi Cross",
                 "\u6309\u952e-\u8054\u7ed3Solid Reactive Nexus",
                 "\u6309\u952e-\u591a\u8054\u7ed3Solid Reactive Multi Nexus",
-                "\u98de\u6e85Spash",
+                "\u98de\u6e85Splash",
                 "\u591a\u98de\u6e85Multi Splash",
                 "\u5355\u8272\u98de\u6e85Solid Splash",
                 "\u5355\u8272\u591a\u98de\u6e85Solid Multi Splash"
